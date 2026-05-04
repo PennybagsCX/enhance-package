@@ -1,0 +1,21 @@
+write a function to sort an array
+
+Think step-by-step:
+1. First, analyze what sorting algorithm is appropriate
+2. Then, implement the sorting logic
+3. Next, add edge case handling
+4. Finally, verify with test cases
+
+Break this down into clear steps:
+□ Choose sorting algorithm
+□ Implement the function
+□ Handle edge cases (empty array, single element)
+□ Add documentation
+□ Test with examples
+
+Example output format:
+```javascript
+function sortArray(arr) {
+  // Your implementation here
+}
+```

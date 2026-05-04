@@ -1,0 +1,54 @@
+Build a real-time analytics dashboard with React and TypeScript
+
+**Context:**
+- Tech stack: React 18+, TypeScript, modern CSS
+- Project type: Web application dashboard
+- Target users: Business analysts and data team
+
+**Objective:** Create a modular, responsive analytics dashboard
+
+**Step-by-Step Implementation:**
+
+1. **Architecture**
+   - Component hierarchy and layout
+   - Data flow (props vs context vs state management)
+   - Real-time update strategy (WebSocket vs polling)
+
+2. **Component Structure**
+   ```tsx
+   // Layout components
+   interface DashboardProps {
+     widgets: WidgetConfig[];
+     dataSource: DataSource;
+     refreshInterval?: number;
+   }
+
+   export function Dashboard({ widgets, dataSource, refreshInterval }: DashboardProps) {
+     // Dashboard implementation
+   }
+   ```
+
+3. **Widget System**
+   - Chart widgets (line, bar, pie, area)
+   - Stat cards (KPI displays)
+   - Table widgets (sortable, filterable)
+   - Each widget: loading, error, empty states
+
+4. **Key Features**
+   - Responsive grid layout
+   - Widget drag-and-drop
+   - Date range filtering
+   - Auto-refresh with configurable intervals
+   - Dark/light mode
+
+5. **Edge Cases**
+   - Slow network — show skeleton loading
+   - No data — show empty state
+   - API errors — show error with retry
+   - Large datasets — virtualize tables
+
+**Provide:**
+- Complete component code with TypeScript types
+- CSS/styling approach
+- Data fetching hooks
+- Test examples

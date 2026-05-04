@@ -1,0 +1,44 @@
+Explain how async/await works in JavaScript
+
+**Context:** Understanding JavaScript's asynchronous programming model
+
+**Objective:** Provide a clear, step-by-step explanation of async/await
+
+**Step-by-Step Approach:**
+
+1. **Start with the problem** — Why do we need async/await?
+   - Callback hell
+   - Promise chaining complexity
+   - Readability issues
+
+2. **Explain the fundamentals**
+   - What `async` does to a function
+   - What `await` does to a promise
+   - How they work together
+
+3. **Provide concrete examples**
+   ```javascript
+   // Before (Promises)
+   function fetchUser(id) {
+     return fetch(`/api/users/${id}`)
+       .then(res => res.json())
+       .then(user => fetch(`/api/posts?userId=${user.id}`))
+       .then(res => res.json());
+   }
+
+   // After (async/await)
+   async function fetchUser(id) {
+     const userRes = await fetch(`/api/users/${id}`);
+     const user = await userRes.json();
+     const postsRes = await fetch(`/api/posts?userId=${user.id}`);
+     return await postsRes.json();
+   }
+   ```
+
+4. **Common patterns and best practices**
+   - Error handling with try/catch
+   - Parallel execution with Promise.all
+   - Sequential vs parallel execution
+
+**Output Format:**
+Provide explanation with code examples in markdown format, using code blocks with language specification.

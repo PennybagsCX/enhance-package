@@ -1,0 +1,1 @@
+design the database schema for an e-commerce app

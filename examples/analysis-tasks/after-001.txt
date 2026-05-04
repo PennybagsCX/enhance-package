@@ -1,0 +1,43 @@
+analyze why this api endpoint is slow
+
+**Analysis Framework:**
+
+**1. Observation**
+- What is the current response time?
+- What is the expected response time?
+- What data is being returned?
+
+**2. Investigation**
+Use the ReAct framework:
+
+**Thought:** Consider common performance bottlenecks
+**Action:** Examine the endpoint code for:
+  - Database queries (N+1 queries, missing indexes)
+  - External API calls
+  - Data processing/transformations
+  - Caching strategy
+**Observation:** Document findings
+
+**3. Analysis Checklist:**
+- [ ] Database query efficiency
+- [ ] Network requests count
+- [ ] Data payload size
+- [ ] Caching implementation
+- [ ] Code complexity
+- [ ] Resource utilization
+
+**4. Recommendations Structure:**
+For each bottleneck found:
+```
+Issue: [Description]
+Impact: [High/Medium/Low]
+Solution: [Specific recommendation]
+Expected Improvement: [Estimated gain]
+```
+
+**5. Output Format:**
+Provide analysis as:
+- Executive summary
+- Detailed findings with code examples
+- Prioritized recommendations
+- Implementation roadmap

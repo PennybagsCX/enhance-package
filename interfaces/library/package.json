@@ -1,0 +1,38 @@
+{
+  "name": "enhance",
+  "version": "1.0.0",
+  "description": "Prompt enhancement engine using state-of-the-art techniques",
+  "type": "module",
+  "main": "index.js",
+  "types": "types.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./types.d.ts"
+    },
+    "./core": "./core/index.js"
+  },
+  "bin": {
+    "enhance": "./command/enhance.js"
+  },
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "validate": "node scripts/validate.js"
+  },
+  "keywords": [
+    "prompt-enhancement",
+    "prompt-engineering",
+    "chain-of-thought",
+    "few-shot-learning",
+    "react-framework",
+    "ai",
+    "llm"
+  ],
+  "author": "!Enhance Contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "./schema.json",
+  "triggers": ["!enhance", "!improve", "enhance!", "improve!"],
+  "enabledStages": [
+    "context",
+    "intent",
+    "structure",
+    "techniques",
+    "application",
+    "verification",
+    "explanation",
+    "iteration"
+  ],
+  "output": {
+    "format": "boxed",
+    "saveToFile": true,
+    "savePath": ".claude/enhanced-prompts/",
+    "includeOriginal": true
+  },
+  "execution": {
+    "autoExecute": true,
+    "requireConfirmation": false
+  },
+  "strictMode": true,
+  "enableIteration": true,
+  "includeOriginal": true,
+  "presetName": "aggressive"
+}

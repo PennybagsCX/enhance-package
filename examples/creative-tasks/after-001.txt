@@ -1,0 +1,40 @@
+Write a technical blog post explaining microservices architecture
+
+**Context:**
+- Target audience: Mid-level software engineers
+- Tone: Informative, practical, balanced
+- Length: ~1500-2000 words
+- Include: Code examples and architecture diagrams (described in text)
+
+**Objective:** Help engineers understand when and how to use microservices, with honest tradeoff analysis
+
+**Structure:**
+
+1. **Hook** — Start with a relatable scenario (monolith pain)
+2. **What are microservices?** — Clear definition with simple analogy
+3. **When to use them** — Decision framework, not just hype
+4. **When NOT to use them** — Honest about complexity costs
+5. **Implementation patterns** — Service discovery, API gateways, event-driven communication
+6. **Code example** — Simple service-to-service communication
+7. **Deployment considerations** — Containers, orchestration, monitoring
+8. **Lessons learned** — Practical gotchas from real experience
+
+**Writing Guidelines:**
+- Use concrete examples, not abstractions
+- Include code snippets where they clarify concepts
+- Acknowledge tradeoffs honestly
+- Avoid buzzword bingo
+- End with actionable next steps
+
+**Example Code Pattern:**
+```javascript
+// Simple service communication
+async function getOrderWithUser(orderId) {
+  const order = await orderService.getOrder(orderId);
+  const user = await userService.getUser(order.userId);
+  return { ...order, user };
+}
+```
+
+**Output Format:**
+Full blog post in markdown with proper headings, code blocks, and a clear narrative arc.

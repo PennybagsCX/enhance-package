@@ -1,0 +1,55 @@
+Design the database schema for an e-commerce application
+
+**Context:**
+- Database: PostgreSQL (relational)
+- Scale: Medium — expect 10K-100K daily orders at peak
+- Features: Products, users, orders, payments, inventory, reviews
+
+**Objective:** Design a normalized, performant schema that supports core e-commerce operations
+
+**Design Process:**
+
+1. **Identify Entities**
+   - Users (customers, admins)
+   - Products (catalog, variants, categories)
+   - Orders (line items, status tracking)
+   - Payments (transactions, refunds)
+   - Inventory (stock levels, reservations)
+   - Reviews and ratings
+
+2. **Define Relationships**
+   - User → Orders (1:many)
+   - Order → Line Items (1:many)
+   - Product → Variants (1:many)
+   - Product → Categories (many:many)
+   - User → Reviews (1:many)
+
+3. **Key Design Decisions**
+   - Soft delete vs hard delete
+   - Currency handling (integer cents vs decimal)
+   - Address storage (normalized vs embedded)
+   - Product variant modeling (EAV vs JSON vs columns)
+   - Audit trail approach
+
+4. **Performance Considerations**
+   - Indexing strategy for common queries
+   - Partitioning for orders table (by date)
+   - Denormalization points (order totals, product ratings)
+   - Connection pooling
+
+5. **Edge Cases**
+   - Concurrent inventory updates (optimistic locking)
+   - Order status state machine (prevents invalid transitions)
+   - Multi-currency support
+   - Product price history (price at time of order vs current price)
+
+**Output Format:**
+Provide as SQL DDL statements with comments explaining key decisions:
+```sql
+CREATE TABLE users (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  -- ...
+);
+```
+
+Include an ERD description showing all tables and relationships.

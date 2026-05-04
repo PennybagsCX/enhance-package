@@ -1,0 +1,48 @@
+create a react component for a user profile card
+
+**Context Gathering:**
+- Tech stack detected: React
+- Project type: Web application
+
+**Objective:** Create a reusable UserProfileCard component
+
+**Step-by-Step Implementation:**
+
+1. **Define component structure**
+   - Props interface
+   - State requirements
+   - Layout design
+
+2. **Implement the component**
+   ```jsx
+   function UserProfileCard({ user, onEdit }) {
+     // Component logic
+   }
+   ```
+
+3. **Add styling considerations**
+   - Responsive design
+   - Accessibility features
+
+4. **Handle edge cases**
+   - Missing user data
+   - Loading states
+   - Error handling
+
+**Example output:**
+```jsx
+interface UserProfileCardProps {
+  user: User;
+  onEdit?: (user: User) => void;
+}
+
+export function UserProfileCard({ user, onEdit }: UserProfileCardProps) {
+  // Implementation
+}
+```
+
+Provide:
+- Complete component code
+- TypeScript types/interfaces
+- Basic styling suggestions
+- Usage example

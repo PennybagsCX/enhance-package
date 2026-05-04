@@ -1,0 +1,1 @@
+create a react component for a user profile card

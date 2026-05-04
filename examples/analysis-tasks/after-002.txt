@@ -1,0 +1,34 @@
+Fix the memory leak in the application
+
+**Objective:** Identify and resolve memory leak(s) causing increased memory usage over time
+
+**Investigation Framework (ReAct):**
+
+**Thought:** Memory leaks typically come from: uncleaned event listeners, closures holding references, growing caches, detached DOM nodes, or uncleared timers/intervals.
+
+**Action:** Systematically check each category:
+- [ ] Event listeners — Are all listeners removed on component unmount?
+- [ ] Closures — Do any closures capture large objects unnecessarily?
+- [ ] Caches — Do caches have size limits and TTLs?
+- [ ] DOM references — Are references to detached DOM elements cleared?
+- [ ] Timers — Are all intervals/timeouts cleared on cleanup?
+- [ ] Subscriptions — Are observables/streams unsubscribed?
+
+**Observation:** Document findings for each category.
+
+**Step-by-Step Resolution:**
+
+1. **Reproduce** — Confirm the leak with heap snapshots
+2. **Profile** — Use Chrome DevTools Memory tab to identify retained objects
+3. **Identify** — Find the shortest retaining path
+4. **Fix** — Apply the appropriate cleanup
+5. **Verify** — Confirm memory stabilizes after fix
+
+**Output Format:**
+For each leak found, provide:
+```
+Location: [file:line]
+Cause: [Root cause]
+Fix: [Code solution]
+Prevention: [How to prevent recurrence]
+```

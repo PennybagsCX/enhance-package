@@ -1,0 +1,74 @@
+{
+  "testPrompts": [
+    {
+      "id": "simple-001",
+      "input": "write a function to sort an array",
+      "category": "code_implementation",
+      "expectedComplexity": "simple",
+      "expectedTechniques": ["taskDecomposition", "structuredOutputs"]
+    },
+    {
+      "id": "bugfix-001",
+      "input": "fix the authentication bug in the login handler",
+      "category": "bug_fix",
+      "expectedComplexity": "moderate",
+      "expectedTechniques": ["reactFramework", "chainOfThought"]
+    },
+    {
+      "id": "analysis-001",
+      "input": "analyze why the API endpoint is slow",
+      "category": "analysis",
+      "expectedComplexity": "moderate",
+      "expectedTechniques": ["chainOfThought", "structuredOutputs"]
+    },
+    {
+      "id": "refactor-001",
+      "input": "refactor the database module to use connection pooling",
+      "category": "refactoring",
+      "expectedComplexity": "moderate",
+      "expectedTechniques": ["taskDecomposition", "chainOfThought"]
+    },
+    {
+      "id": "complex-001",
+      "input": "build a complete authentication system with OAuth2, JWT, session management, and role-based access control",
+      "category": "code_implementation",
+      "expectedComplexity": "complex",
+      "expectedTechniques": ["chainOfThought", "taskDecomposition", "fewShotLearning"]
+    },
+    {
+      "id": "docs-001",
+      "input": "document the API endpoints for the user service",
+      "category": "documentation",
+      "expectedComplexity": "moderate",
+      "expectedTechniques": ["structuredOutputs"]
+    },
+    {
+      "id": "test-001",
+      "input": "write unit tests for the payment processing module",
+      "category": "testing",
+      "expectedComplexity": "moderate",
+      "expectedTechniques": ["fewShotLearning", "structuredOutputs"]
+    },
+    {
+      "id": "design-001",
+      "input": "design the architecture for a microservices system",
+      "category": "design",
+      "expectedComplexity": "complex",
+      "expectedTechniques": ["chainOfThought", "taskDecomposition"]
+    },
+    {
+      "id": "security-001",
+      "input": "fix the security vulnerability in the input validation and add proper error handling",
+      "category": "bug_fix",
+      "expectedComplexity": "complex",
+      "expectedTechniques": ["reactFramework", "chainOfThought"]
+    },
+    {
+      "id": "minimal-001",
+      "input": "say hello",
+      "category": "general",
+      "expectedComplexity": "simple",
+      "expectedTechniques": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "prompt-enhancer",
+  "version": "1.0.0",
+  "description": "Automatic prompt enhancement using state-of-the-art prompt engineering techniques",
+  "author": "!Enhance Contributors",
+  "license": "MIT",
+  "keywords": [
+    "prompt-enhancement",
+    "prompt-engineering",
+    "claude-code",
+    "chain-of-thought",
+    "few-shot-learning"
+  ],
+  "engines": {
+    "claude-code": ">=1.0.0"
+  },
+  "files": [
+    "skill.md",
+    "manifest.json"
+  ],
+  "install": {
+    "destination": ".claude/skills/prompt-enhancer/",
+    "hook": "prompt-enhance-hook.sh"
+  },
+  "configuration": {
+    "default": "../../config/default.json",
+    "presets": [
+      "default",
+      "aggressive",
+      "passive"
+    ]
+  }
+}
